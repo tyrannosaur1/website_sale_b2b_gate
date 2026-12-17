@@ -1,51 +1,90 @@
-<div style="max-width:880px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65"><div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#017E84;font-weight:600">Odoo &#183; Website / eCommerce</div><div style="font-size:38px;line-height:1.2;margin:10px 0 14px;font-weight:700">B2B Price Gate &amp; Quote Requests</div><div style="font-size:18px;color:#6b6b6b;margin:0 0 20px;max-width:660px">Keep prices and add-to-cart away from visitors who are not your customers, and turn them into quote requests you can answer.</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Odoo B2B Price Gate &amp; Quote Requests</title>
+</head>
+<body>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 10px">What it looks like</div>
-<div style="margin:0 0 22px"><img src="screenshot_1.png" class="img img-fluid" alt="Screenshot 1" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"><div style="font-size:13px;color:#6b6b6b;margin-top:8px">The product page with the price and the cart button removed; the quote form takes their place.</div></div>
-<div style="margin:0 0 8px"><img src="screenshot_2.png" class="img img-fluid" alt="Screenshot 2" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"><div style="font-size:13px;color:#6b6b6b;margin-top:8px">Quote requests arrive in Sales with the product, the quantity and the customer who asked.</div></div>
+<div style="max-width:900px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65">
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">The problem it solves</div>
-<div style="font-size:14.5px;color:#3d3d3d">A wholesale shop publishes its catalogue, not its price list. Retail visitors should be able to read what you sell, and should not be able to buy at retail, but a visit that ends in nothing is worse than a visit that ends in an enquiry. This module draws the line where you want it and gives the visitor somewhere to go.</div>
+<div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#017E84;font-weight:600">Odoo &#183; Website / eCommerce</div>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Three modes, one switch</div>
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin:16px 0 8px">
-<div style="flex:1 1 230px;min-width:210px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="width:28px;height:3px;border-radius:2px;background:#714B67;margin-bottom:14px"></div><div style="font-size:15px;font-weight:600;margin:0 0 6px">Hide prices only</div><div style="font-size:13.5px;color:#6b6b6b">Prices disappear from the catalogue. The cart still works and shows its own prices, so a customer can order without a quote.</div></div>
-<div style="flex:1 1 230px;min-width:210px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="width:28px;height:3px;border-radius:2px;background:#714B67;margin-bottom:14px"></div><div style="font-size:15px;font-weight:600;margin:0 0 6px">Hide prices and cart</div><div style="font-size:13.5px;color:#6b6b6b">Prices and add-to-cart are both closed. The add-to-cart routes refuse the product instead of answering 200, and checkout is refused for a cart that holds one.</div></div>
-<div style="flex:1 1 230px;min-width:210px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="width:28px;height:3px;border-radius:2px;background:#714B67;margin-bottom:14px"></div><div style="font-size:15px;font-weight:600;margin:0 0 6px">Whole shop behind a login</div><div style="font-size:13.5px;color:#6b6b6b">Every /shop page sends an anonymous visitor to the login screen. Once signed in, the shop behaves normally.</div></div>
+<h2 style="font-size:34px;line-height:1.2;margin:10px 0 10px;font-weight:700">Odoo B2B Price Gate &amp; Quote Requests</h2>
+
+<h3 style="font-size:18px;color:#555;margin:0 0 18px;font-weight:500;max-width:720px">Hide prices and add-to-cart from visitors who are not your approved B2B customers, and turn them into quote requests you can answer.</h3>
+
+<p style="font-size:15px;color:#3d3d3d;margin:0 0 14px">A wholesale catalogue should be visible without publishing your price list. This Odoo module gates prices, add-to-cart or the whole shop behind customer groups you choose, removes prices from the shop surfaces visitors can read, and gives gated visitors a quote request form instead. Requests arrive in Sales with the product, quantity and contact details, and can be emailed to your sales address.</p>
+
+<p style="margin:0 0 26px">
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Odoo 20</span>
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Community &amp; Enterprise</span>
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale + mail</span>
+</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Key Features</h2>
+
+<div style="display:flex;flex-wrap:wrap;gap:0 28px;margin-top:6px">
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Three gate modes per website:</strong> hide prices only (the cart still works and shows its own prices), hide prices and add-to-cart, or put the whole shop behind a login wall.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Choose who sees prices:</strong> pick the customer groups that see the shop as usual. Internal users always see prices so staff can check the site; public visitors never do; leaving the group list empty shows prices to internal users only.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Per-product and per-category policy:</strong> each product or public category can inherit, always show prices, or always hide prices. A category policy applies to its whole subtree, a product&#8217;s own policy wins, and a product in several categories follows the strictest one.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Price block removed, not faded:</strong> on gated product pages the price element is taken out of the HTML, and a customizable message with a &#8220;Request a quote&#8221; button takes its place. In the shop grid the price is replaced by &#8220;Price on request&#8221;.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Closed on the other price surfaces:</strong> the variant selector RPC returns a scrubbed price, search suggestions drop the price line, JSON-LD structured data loses its offers, and the shop price filter is disabled while <code>min_price</code> and <code>max_price</code> parameters are ignored.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Cart and checkout guards:</strong> adding a gated product to the cart is refused by the shop routes and at the model layer; a cart that already holds a gated product is sent back from checkout, payment and confirmation with a clear notice.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Quote request form:</strong> served at <code>/b2b/quote</code>, outside <code>/shop</code>, so it stays reachable even in login-wall mode. It asks for email, phone, quantity and message, validates the email and stores the product and quantity on numbered request lines.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Leads in Sales with email alert:</strong> requests appear under <em>Sales &#8250; Quote Requests</em> with a New / In Progress / Quoted / Cancelled status, filters, and an email notification to the address you configure. A mail failure is logged without losing the stored request.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Duplicate protection:</strong> the same email address sending again on the same website within five minutes gets the existing request &#8212; one lead and one email, so a double click is not counted twice.</div>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Every place a price can escape</div>
-<div style="font-size:14.5px;color:#3d3d3d;margin-bottom:10px">Hiding the price block is the visible half. A module that stops there still answers the same question through five other doors, and the merchant believes the site is closed. Each of these is closed here, and each has a test that fails if it is reopened:</div>
-<div style="display:flex;flex-wrap:wrap;gap:0 28px">
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Product page: the price element is removed from the document, not hidden with a class</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Shop list and search results: the tile shows "Price on request"</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Search suggestions: the price line is dropped from the suggestion payload</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Structured data: no offer and no price in the markup search engines read</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Price filter: the slider is gone and ?min_price is inert instead of a search tool</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Variant selector: the price is scrubbed from the answer its RPC route gives</div>
-</div>
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">How It Works</h2>
+<ol style="font-size:14.5px;color:#3d3d3d;padding-left:22px;margin:8px 0">
+<li style="margin:0 0 8px"><strong>Configure the gate</strong> in <em>Website &#8250; Configuration &#8250; Settings &#8250; B2B Price Gate</em>: enable it, choose the mode, select the customer groups allowed to see prices, enter the quote email address and edit the gate message.</li>
+<li style="margin:0 0 8px"><strong>Visit the shop as a gated visitor:</strong> prices are removed from the product page and shop cards, gated add-to-cart buttons disappear, and a Request a quote button is offered instead.</li>
+<li style="margin:0 0 8px"><strong>Refine visibility:</strong> set a B2B Price Policy on individual products (Sales tab) or public categories to always show or always hide prices for those items while the gate is active.</li>
+<li style="margin:0 0 8px"><strong>The visitor sends a quote request:</strong> email, phone, quantity and message are submitted from the quote form and the visitor lands on a thank-you page.</li>
+<li style="margin:0 0 8px"><strong>Follow up in Sales:</strong> open <em>Sales &#8250; Quote Requests</em>, read the product, quantity, contact and message, and move the request through its statuses as you answer.</li>
+</ol>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Who is allowed to see what</div>
-<div style="font-size:14.5px;color:#3d3d3d">Choose the customer groups that see the shop as usual. A visitor who is not a member of one of them is gated; a signed-in customer who is not either is gated too. Internal users always see prices, so the merchant can check the site without a second account. Leave the group list empty to show prices to nobody but your own staff.</div>
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Screenshots</h2>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Per product and per category</div>
-<div style="font-size:14.5px;color:#3d3d3d">A product can state its own policy: inherit, always show, always hide. Inheriting asks the public categories, then the website; a policy set on a parent category covers its whole subtree, so a catalogue of four hundred leaves is configured once. A product that sits in several categories follows the strictest one. The policy only applies while the gate is on -- a product marked "always hide" does not hide its price on a site that has no gate.</div>
+<div style="margin:0 0 24px"><img src="screenshot_1.png" class="img img-fluid" alt="Gated product page with the price and cart button replaced by the gate message and quote button" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"/><div style="font-size:13px;color:#6b6b6b;margin-top:8px">The product page with the price and the cart button removed; the gate message and quote button take their place.</div></div>
+<div style="margin:0 0 24px"><img src="screenshot_2.png" class="img img-fluid" alt="Quote requests listed in Sales with product, quantity and contact" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"/><div style="font-size:13px;color:#6b6b6b;margin-top:8px">Quote requests arrive in Sales with the product, the quantity and the customer who asked.</div></div>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Quote requests</div>
-<div style="font-size:14.5px;color:#3d3d3d">The product page offers a quote button in place of the price, and the form is served outside /shop so it is reachable even when the whole shop is behind a login. A submission creates a request with its product and quantity, and mails it to the address you configure. The same address sending twice within five minutes gets one request and one email: a double click is not a second lead. The requests are listed in Sales &#8250; Quote Requests with a status you can move as you answer them.</div>
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Frequently Asked Questions</h2>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 6px">Worth knowing</div>
-<div style="font-size:14.5px;color:#3d3d3d">
-<p style="margin:0 0 8px">In "hide prices only", the cart and the checkout keep their prices on purpose -- that mode exists so a customer can order without reading the catalogue. On a site where that is not acceptable, use "hide prices and cart".</p>
-<p style="margin:0 0 8px">A gated product's page stays reachable by its direct URL: the page is not hidden, only the price and the buy button. A visitor can always read the description and ask for a quotation.</p>
-<p style="margin:0">On 16 and 17 the shop caches the rendered product page and grid in memory, shared by every visitor. The module adds its answer to those cache keys, so a visitor and an allowed customer never receive each other's page.</p>
-</div>
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">How do I hide prices in my Odoo shop from visitors who are not customers?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Enable B2B Price Gate in the website settings and choose the mode. Public visitors are gated unless they belong to one of the allowed customer groups, while internal users always see prices so you can check the storefront without a second account.</p>
 
-<div style="font-size:22px;font-weight:700;margin:36px 0 4px">Technical details</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px"><tbody>
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">What is the difference between the three gate modes?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">&#8220;Hide prices only&#8221; removes prices from the catalogue while keeping the cart and checkout working with their own prices. &#8220;Hide prices and add to cart&#8221; also refuses add-to-cart and blocks checkout for gated products. &#8220;Whole shop requires a login&#8221; sends anonymous visitors on <code>/shop</code> pages to the login screen; once signed in, the shop behaves normally.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Can I show prices for some products and hide them for others?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Yes. Set a B2B Price Policy on the product or on a public category: inherit, always show, or always hide. A product&#8217;s own policy wins; otherwise the category tree is read upwards, and a product in several categories follows the strictest result. The policy only applies while the gate is enabled.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Is the hidden price still readable in the page source or API?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">The module closes the common price surfaces: the product page price block is removed from the HTML rather than hidden with CSS, the variant RPC payload is scrubbed, search suggestions drop their price line, JSON-LD offers are removed, the price filter is disabled and its query parameters ignored, and the cart model refuses add-to-cart for gated products.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Where do quote requests go and can they be emailed to us?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Each request is stored under <em>Sales &#8250; Quote Requests</em> with its reference, contact details, product line and message. A notification email is sent to the quote email address you configure; if none is set, the company email is used. Even if the email cannot be sent, the request stays saved.</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Technical Details</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<tbody>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Depends on</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">website_sale, mail</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">License</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Configure</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Website &#8594; Configuration &#8594; Settings &#8594; B2B Price Gate</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Read the requests</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Sales &#8594; Quote Requests</td></tr>
-</tbody></table>
-<div style="border-top:1px solid #e7e3e5;margin-top:44px;padding-top:14px;font-size:12.5px;color:#8a8189">website_sale_b2b_gate &#183; ModForge</div></div>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Configure</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Website &#8250; Configuration &#8250; Settings &#8250; B2B Price Gate</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Read the requests</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Sales &#8250; Quote Requests</td></tr>
+</tbody>
+</table>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Supported Editions</h2>
+<p style="font-size:14.5px;color:#3d3d3d;margin:0 0 8px">Community &amp; Enterprise &nbsp;|&nbsp; Odoo 20</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Support</h2>
+<p style="font-size:14px;color:#3d3d3d;margin:0">Questions about setup or a feature? Contact us through the Support button on this page.</p>
+
+<div style="border-top:1px solid #e7e3e5;margin-top:36px;padding-top:14px;font-size:12.5px;color:#8a8189">website_sale_b2b_gate &#183; ModForge</div>
+</div>
+
+</body>
+</html>
