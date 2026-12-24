@@ -2,7 +2,7 @@
 {
     "name": "Odoo B2B Price Gate | Hide Prices & Add to Cart, Collect Quote Requests",
     "version": "20.0.1.0.0",
-    "summary": "Hide prices and add to cart from visitors who are not your approved B2B customers in Odoo, and turn them into quote requests you can answer.",
+    "summary": "B2B gate for Odoo: hide price and add to cart from visitors who are not your approved B2B customers, and turn them into quote requests you can answer.",
     "author": "ModForge",
     "license": "OPL-1",
     "category": "Website/Website",
